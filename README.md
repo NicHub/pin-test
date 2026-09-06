@@ -10,3 +10,8 @@ pio run -e seeed_xiao_nrf52840-tx -t upload # -t nobuild
 pio device monitor -e seeed_xiao_nrf52840-tx
 ```
 
+Fausse modif pour tester lien symbolique
+
+```shell
+ln -s .git_nogit_nokdrive .git
+````
