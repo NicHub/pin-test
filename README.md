@@ -14,4 +14,5 @@ Fausse modif pour tester lien symbolique
 
 ```shell
 mv .git .git_nogit_nokdrive && ln -s .git_nogit_nokdrive .git
+mv .git .git_nogit_nogitclean_nokdrive && ln -s .git_nogit_nogitclean_nokdrive .git
 ````
