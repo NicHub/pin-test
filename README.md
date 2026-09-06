@@ -10,8 +10,10 @@ pio run -e seeed_xiao_nrf52840-tx -t upload # -t nobuild
 pio device monitor -e seeed_xiao_nrf52840-tx
 ```
 
-Fausse modif pour tester lien symbolique
-
 ```shell
-mv .git .git_nogit_nogitclean_nokdrive && ln -s .git_nogit_nogitclean_nokdrive .git
+# !!! WARNING This solution is not tolerant to `git clean -fdx` !!!
+CUR_GIT_DIR=".git"
+NEW_GIT_DIR=".git-nogit-nogitclean-nokdrive"
+mv "$CUR_GIT_DIR" "$NEW_GIT_DIR"
+ln -s "$NEW_GIT_DIR" "$CUR_GIT_DIR"
 ````
